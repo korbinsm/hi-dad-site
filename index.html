@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Told You So</title>
+<style>
+  body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:system-ui,-apple-system,sans-serif;
+       background:linear-gradient(135deg,#1e3a8a,#7c3aed);color:#fff;text-align:center;padding:16px}
+  h1{font-size:clamp(2rem,7vw,4rem);margin:0 0 .3em}
+  p{font-size:1.2rem;opacity:.9;max-width:36ch;margin:.5em auto}
+  .card{background:rgba(255,255,255,.1);border-radius:16px;padding:2rem 1.5rem;backdrop-filter:blur(6px)}
+  button{margin-top:1rem;font-size:1.1rem;padding:.7em 1.4em;border:0;border-radius:999px;background:#facc15;color:#1e1b4b;cursor:pointer;font-weight:700}
+  small{display:block;margin-top:1.5rem;opacity:.7}
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>👋 Hi Dad!</h1>
+    <p>This website is live on the internet. It cost <strong>$0</strong> and took about a minute to launch.</p>
+    <button onclick="this.textContent=['Told you so 😎','Still free 💸','Still fast ⚡','Okay, stop clicking 😂'][(this.n=(this.n||0)+1)%4]">Click me</button>
+    <small>Hosted free on GitHub Pages · launched <span id="d"></span></small>
+  </div>
+  <script>document.getElementById('d').textContent=new Date(document.lastModified).toLocaleDateString()</script>
+</body>
+</html>
